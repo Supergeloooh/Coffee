@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E4DEC2D-B2CE-4115-9262-974597F3AFE0}|Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj|c:\\users\\angel\\onedrive\\desktop\\motortrade\\coffee_machine\\coffee_machine_dal\\coffee\\coffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E4DEC2D-B2CE-4115-9262-974597F3AFE0}|Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj|solutionrelative:coffee_machine_dal\\coffee\\coffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E4DEC2D-B2CE-4115-9262-974597F3AFE0}|Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj|c:\\users\\angel\\onedrive\\desktop\\motortrade\\coffee_machine\\coffee_machine_dal\\dbcontext\\coffeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E4DEC2D-B2CE-4115-9262-974597F3AFE0}|Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj|solutionrelative:coffee_machine_dal\\dbcontext\\coffeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF73444-2D92-4C2D-8EA2-612013F813C3}|Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj|C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\coffee_machine_utilities\\errorlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF73444-2D92-4C2D-8EA2-612013F813C3}|Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj|solutionrelative:coffee_machine_utilities\\errorlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB1B2DAC-549D-4D58-830D-F8084E649DA8}|Coffee_Machine\\Coffee_Machine_API.csproj|c:\\users\\angel\\onedrive\\desktop\\motortrade\\coffee_machine\\coffee_machine\\coffee_machine_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB1B2DAC-549D-4D58-830D-F8084E649DA8}|Coffee_Machine\\Coffee_Machine_API.csproj|solutionrelative:coffee_machine\\coffee_machine_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C64A40-E1D0-4D42-AC48-479AD53CCA66}|Coffee_Machine_Core\\Coffee_Machine_Core.csproj|C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\coffee_machine_core\\shared\\utilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C64A40-E1D0-4D42-AC48-479AD53CCA66}|Coffee_Machine_Core\\Coffee_Machine_Core.csproj|solutionrelative:coffee_machine_core\\shared\\utilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF73444-2D92-4C2D-8EA2-612013F813C3}|Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj|c:\\users\\angel\\onedrive\\desktop\\motortrade\\coffee_machine\\coffee_machine_utilities\\resultview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF73444-2D92-4C2D-8EA2-612013F813C3}|Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj|solutionrelative:coffee_machine_utilities\\resultview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAA82B90-A7EF-42CD-A7E0-F82F309AE92B}|Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj|C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\coffee_machine_dto\\coffee\\getbrewcoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAA82B90-A7EF-42CD-A7E0-F82F309AE92B}|Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj|solutionrelative:coffee_machine_dto\\coffee\\getbrewcoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF73444-2D92-4C2D-8EA2-612013F813C3}|Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj|C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\coffee_machine_utilities\\jqgridfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF73444-2D92-4C2D-8EA2-612013F813C3}|Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj|solutionrelative:coffee_machine_utilities\\jqgridfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{904A5D33-56D6-48A1-A02D-B313AB802786}|Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj|C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\coffee_machine_bll\\coffee\\getbrewcoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{904A5D33-56D6-48A1-A02D-B313AB802786}|Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj|solutionrelative:coffee_machine_bll\\coffee\\getbrewcoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49C64A40-E1D0-4D42-AC48-479AD53CCA66}|Coffee_Machine_Core\\Coffee_Machine_Core.csproj|C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\coffee_machine_core\\coffee\\coffeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49C64A40-E1D0-4D42-AC48-479AD53CCA66}|Coffee_Machine_Core\\Coffee_Machine_Core.csproj|solutionrelative:coffee_machine_core\\coffee\\coffeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB1B2DAC-549D-4D58-830D-F8084E649DA8}|Coffee_Machine\\Coffee_Machine_API.csproj|c:\\users\\angel\\onedrive\\desktop\\motortrade\\coffee_machine\\coffee_machine\\controllers\\coffeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB1B2DAC-549D-4D58-830D-F8084E649DA8}|Coffee_Machine\\Coffee_Machine_API.csproj|solutionrelative:coffee_machine\\controllers\\coffeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF73444-2D92-4C2D-8EA2-612013F813C3}|Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj|C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\coffee_machine_utilities\\apicredentials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF73444-2D92-4C2D-8EA2-612013F813C3}|Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj|solutionrelative:coffee_machine_utilities\\apicredentials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Coffee.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\Coffee\\Coffee.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_DAL\\Coffee\\Coffee.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\Coffee\\Coffee.cs",
+              "RelativeToolTip": "Coffee_Machine_DAL\\Coffee\\Coffee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:04:39.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResultVIew.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\ResultVIew.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_Utilities\\ResultVIew.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\ResultVIew.cs",
+              "RelativeToolTip": "Coffee_Machine_Utilities\\ResultVIew.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:01:31.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Coffee_Machine_API",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\Coffee_Machine_API.csproj",
+              "RelativeDocumentMoniker": "Coffee_Machine\\Coffee_Machine_API.csproj",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\Coffee_Machine_API.csproj",
+              "RelativeToolTip": "Coffee_Machine\\Coffee_Machine_API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T09:51:42.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorLog.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\ErrorLog.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_Utilities\\ErrorLog.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\ErrorLog.cs",
+              "RelativeToolTip": "Coffee_Machine_Utilities\\ErrorLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:19:01.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Utilities.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Shared\\Utilities.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_Core\\Shared\\Utilities.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Shared\\Utilities.cs",
+              "RelativeToolTip": "Coffee_Machine_Core\\Shared\\Utilities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:17:49.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetBrewCoffee.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_BLL\\Coffee\\GetBrewCoffee.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_BLL\\Coffee\\GetBrewCoffee.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_BLL\\Coffee\\GetBrewCoffee.cs",
+              "RelativeToolTip": "Coffee_Machine_BLL\\Coffee\\GetBrewCoffee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:13:26.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JQGridFilter.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\JQGridFilter.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_Utilities\\JQGridFilter.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\JQGridFilter.cs",
+              "RelativeToolTip": "Coffee_Machine_Utilities\\JQGridFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:40:21.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetBrewCoffee.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DTO\\Coffee\\GetBrewCoffee.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_DTO\\Coffee\\GetBrewCoffee.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DTO\\Coffee\\GetBrewCoffee.cs",
+              "RelativeToolTip": "Coffee_Machine_DTO\\Coffee\\GetBrewCoffee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:39:15.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "APICredentials.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\APICredentials.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_Utilities\\APICredentials.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\APICredentials.cs",
+              "RelativeToolTip": "Coffee_Machine_Utilities\\APICredentials.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:34:19.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CoffeeService.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Coffee\\CoffeeService.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_Core\\Coffee\\CoffeeService.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Coffee\\CoffeeService.cs",
+              "RelativeToolTip": "Coffee_Machine_Core\\Coffee\\CoffeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:29:42.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CoffeeController.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\Controllers\\CoffeeController.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine\\Controllers\\CoffeeController.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\Controllers\\CoffeeController.cs",
+              "RelativeToolTip": "Coffee_Machine\\Controllers\\CoffeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:26:09.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CoffeeContext.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\DBContext\\CoffeeContext.cs",
+              "RelativeDocumentMoniker": "Coffee_Machine_DAL\\DBContext\\CoffeeContext.cs",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\DBContext\\CoffeeContext.cs",
+              "RelativeToolTip": "Coffee_Machine_DAL\\DBContext\\CoffeeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:05:26.06Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

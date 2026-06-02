@@ -1,0 +1,6 @@
+C:\Users\angel\OneDrive\Desktop\Motortrade\Coffee_Machine\Coffee_Machine\obj\Debug\net8.0\Coffee_Machine_API.csproj.AssemblyReference.cache
+C:\Users\angel\OneDrive\Desktop\Motortrade\Coffee_Machine\Coffee_Machine\obj\Debug\net8.0\Coffee_Machine_API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\OneDrive\Desktop\Motortrade\Coffee_Machine\Coffee_Machine\obj\Debug\net8.0\Coffee_Machine_API.AssemblyInfoInputs.cache
+C:\Users\angel\OneDrive\Desktop\Motortrade\Coffee_Machine\Coffee_Machine\obj\Debug\net8.0\Coffee_Machine_API.AssemblyInfo.cs
+C:\Users\angel\OneDrive\Desktop\Motortrade\Coffee_Machine\Coffee_Machine\obj\Debug\net8.0\Coffee_Machine_API.csproj.CoreCompileInputs.cache
+C:\Users\angel\OneDrive\Desktop\Motortrade\Coffee_Machine\Coffee_Machine\obj\Debug\net8.0\Coffee_Machine_API.MvcApplicationPartsAssemblyInfo.cache
