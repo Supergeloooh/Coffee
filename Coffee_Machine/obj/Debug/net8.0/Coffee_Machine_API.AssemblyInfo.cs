@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Coffee_Machine_API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e6b19bc0764bf93f04988ce7c8ffc8f1008fb75e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Coffee_Machine_API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Coffee_Machine_API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

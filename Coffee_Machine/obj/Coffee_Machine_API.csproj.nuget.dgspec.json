@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\Coffee_Machine_API.csproj": {}
+    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine\\Coffee_Machine_API.csproj": {}
   },
   "projects": {
-    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\Coffee_Machine_API.csproj": {
+    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine\\Coffee_Machine_API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\Coffee_Machine_API.csproj",
+        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine\\Coffee_Machine_API.csproj",
         "projectName": "Coffee_Machine_API",
-        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\Coffee_Machine_API.csproj",
+        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine\\Coffee_Machine_API.csproj",
         "packagesPath": "C:\\Users\\angel\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine\\obj\\",
+        "outputPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,20 +32,20 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj": {
-                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj"
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj"
               },
-              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj": {
-                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj"
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj"
               },
-              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj": {
-                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj"
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj"
               },
-              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj": {
-                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj"
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj"
               },
-              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
-                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj"
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj"
               }
             }
           }
@@ -100,17 +100,17 @@
         }
       }
     },
-    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj": {
+    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj": {
       "restore": {
-        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj",
+        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj",
         "projectName": "Coffee_Machine_BLL",
-        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj",
+        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj",
         "UsingMicrosoftNETSdk": false,
         "frameworks": {
           "net472": {
             "projectReferences": {
-              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
-                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj"
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj"
               }
             }
           }
@@ -120,81 +120,59 @@
         "net472": {}
       }
     },
-    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj": {
+    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj": {
       "restore": {
-        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj",
+        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj",
         "projectName": "Coffee_Machine_Core",
-        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj",
-        "packagesPath": "C:\\Users\\angel\\.nuget\\packages\\",
-        "projectStyle": "PackagesConfig",
+        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Core\\Coffee_Machine_Core.csproj",
         "UsingMicrosoftNETSdk": false,
-        "configFilePaths": [
-          "C:\\Users\\angel\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
-        ],
-        "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "https://api.nuget.org/v3/index.json": {}
-        },
         "frameworks": {
           "net472": {
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_BLL\\Coffee_Machine_BLL.csproj"
+              },
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj"
+              },
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj"
+              }
+            }
           }
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low"
-        },
-        "packagesConfigPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Core\\packages.config"
+        }
       },
       "frameworks": {
         "net472": {}
       }
     },
-    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj": {
+    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj": {
       "restore": {
-        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj",
+        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj",
         "projectName": "Coffee_Machine_DAL",
-        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj",
-        "packagesPath": "C:\\Users\\angel\\.nuget\\packages\\",
-        "projectStyle": "PackagesConfig",
+        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DAL\\Coffee_Machine_DAL.csproj",
         "UsingMicrosoftNETSdk": false,
-        "configFilePaths": [
-          "C:\\Users\\angel\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
-        ],
-        "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "https://api.nuget.org/v3/index.json": {}
-        },
         "frameworks": {
           "net48": {
             "projectReferences": {}
           }
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low"
-        },
-        "packagesConfigPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DAL\\packages.config"
+        }
       },
       "frameworks": {
         "net48": {}
       }
     },
-    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj": {
+    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj": {
       "restore": {
-        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj",
+        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj",
         "projectName": "Coffee_Machine_DTO",
-        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj",
+        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_DTO\\Coffee_Machine_DTO.csproj",
         "UsingMicrosoftNETSdk": false,
         "frameworks": {
           "net472": {
             "projectReferences": {
-              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
-                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj"
+              "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
+                "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj"
               }
             }
           }
@@ -204,11 +182,11 @@
         "net472": {}
       }
     },
-    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
+    "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj": {
       "restore": {
-        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj",
+        "projectUniqueName": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj",
         "projectName": "Coffee_Machine_Utilities",
-        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee_Machine\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj",
+        "projectPath": "C:\\Users\\angel\\OneDrive\\Desktop\\Motortrade\\Coffee\\Coffee_Machine_Utilities\\Coffee_Machine_Utilities.csproj",
         "UsingMicrosoftNETSdk": false,
         "frameworks": {
           "net472": {
